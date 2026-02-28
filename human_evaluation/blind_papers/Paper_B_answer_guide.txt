@@ -1,0 +1,50 @@
+ANSWER GUIDE — PAPER B
+==================================================
+
+QUESTION 1
+----------------------------------------
+  (a) [5 marks] [Bloom: Understand] [Topic: Safety vs. Reliability]
+      1. Define 'safety' as the condition of being protected from or unlikely to cause danger, risk, or injury. 2. Define 'reliability' as the quality of being trustworthy or performing consistently well over time. 3. Mention that a reliable system is not necessarily safe, and provide an example to illustrate the difference.
+
+  (b) [10 marks] [Bloom: Apply] [Topic: Risk Assessment]
+      1. Identify assets (e.g., user data, financial records). 2. Assess the value of these assets. 3. Identify potential threats (e.g., cyber-attacks, data breaches). 4. Discuss possible impacts on safety (e.g., loss of user funds) and reliability (e.g., system downtime). 5. Suggest control measures and evaluate their feasibility.
+
+  (c) [10 marks] [Bloom: Evaluate] [Topic: Dependability Properties]
+      1. Define dependability and its components (safety, reliability). 2. Explain how safety prevents harm while reliability ensures performance. 3. Discuss a scenario (e.g., failure of a medical device) where lack of safety/reliability leads to harm. 4. Conclude with the necessity of integrating both properties for dependable systems.
+
+
+QUESTION 2
+----------------------------------------
+  (a) [5 marks] [Bloom: Remember] [Topic: Fault-Error-Failure Model]
+      1. Definition of the Fault-Error-Failure model. 2. Explanation of the chain from human error to system failure. 3. Importance for reliability engineering.
+
+  (b) [8 marks] [Bloom: Analyze] [Topic: Redundancy and Diversity]
+      1. Definitions of redundancy and diversity. 2. How each contributes to fault tolerance. 3. Examples of their application in safety-critical systems. 4. Risks such as increased complexity and potential for additional bugs.
+
+  (c) [12 marks] [Bloom: Create] [Topic: Safety-Critical Systems]
+      1. Description of the medical device and its functionality. 2. Key safety requirements (e.g., compliance with standards, error handling). 3. Redundancy strategies (e.g., hardware, software diversity). 4. Testing methodologies (e.g., fault injection, simulation). 5. Justification of design choices based on safety and reliability principles.
+
+
+QUESTION 3
+----------------------------------------
+  (a) [6 marks] [Bloom: Understand] [Topic: Regulations and Compliance]
+      1. Definition of 'regulation' as rules or mandates established by authorities. 2. Definition of 'compliance' as the process of adhering to these regulations. 3. Importance of both in maintaining software safety and security, including examples from regulations like GDPR or HIPAA.
+
+  (b) [8 marks] [Bloom: Apply] [Topic: Functional Reliability Requirements]
+      1. Identification of two types from checking, recovery, redundancy, or process requirements. 2. Description of each requirement with specific examples (e.g., recovery requirements could involve data backup systems). 3. Application to the healthcare context, ensuring patient safety and data integrity.
+
+  (c) [11 marks] [Bloom: Analyze] [Topic: Availability and Reliability]
+      1. Explanation of availability as the system's operational readiness and reliability as its ability to perform consistently without failure. 2. Discussion on how failures can disrupt air traffic operations, leading to safety risks. 3. Strategies to enhance both, such as redundancy, routine maintenance, and rigorous testing protocols.
+
+
+QUESTION 4
+----------------------------------------
+  (a) [5 marks] [Bloom: Remember] [Topic: Sociotechnical Systems]
+      Key points: Definition of sociotechnical system; importance of technical components (hardware/software) and non-technical components (people, processes, regulations); understanding that both elements influence system dependability.
+
+  (b) [10 marks] [Bloom: Evaluate] [Topic: Resilience Engineering]
+      Key points: Explanation of each stage; real-world applicability to a cyber-attack scenario; evaluation of how each stage helps maintain critical services and recover from failures; relationship to overall dependability.
+
+  (c) [10 marks] [Bloom: Create] [Topic: Security Dimensions]
+      Key points: Description of resilience strategy components; incorporation of Recognition, Resistance, Recovery, and Reinstatement stages; identification of potential security threats; methods of implementation (e.g., redundancy, regular testing); assessment strategies (e.g., resilience testing, monitoring).
+

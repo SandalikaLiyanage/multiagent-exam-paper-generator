@@ -1,0 +1,62 @@
+ANSWER GUIDE — PAPER A
+==================================================
+
+QUESTION 1
+----------------------------------------
+  (a) [5 marks] [Bloom: Understand] [Topic: Dependability properties]
+      1. Definition of dependability as the degree of trust in a system. 2. Explanation of contextual nature of dependability. 3. Mention of factors such as system purpose, risk level, and impact on users.
+
+  (b) [8 marks] [Bloom: Apply] [Topic: Safety-critical systems]
+      1. Identification of the insulin pump as a safety-critical system. 2. Explanation of primary safety-critical impacts (direct effects on human life). 3. Discussion of relevant dependability properties such as safety and reliability. 4. Example of potential consequences of failure.
+
+  (c) [7 marks] [Bloom: Analyze] [Topic: Risk assessment]
+      1. Description of potential risks (e.g., harm to users, environmental impact). 2. Explanation of risk assessment methodologies. 3. Role of safety cases in mitigating risks. 4. Discussion of safety engineering practices that can enhance system dependability.
+
+
+QUESTION 2
+----------------------------------------
+  (a) [5 marks] [Bloom: Remember] [Topic: Fault-Error-Failure model]
+      Define the Fault-Error-Failure model; explain its significance in tracing the transition from human mistakes to system failures; list the components: Human Error, System Fault, System Error, System Failure.
+
+  (b) [8 marks] [Bloom: Apply] [Topic: Redundancy and diversity]
+      Discuss implementing redundancy (e.g., backup components, failover systems) and diversity (e.g., using different programming languages, independent teams) to prevent common mode failures; provide examples of techniques such as architectural diversity or using different algorithms.
+
+  (c) [7 marks] [Bloom: Analyze] [Topic: Dependability economics]
+      Examine the costs associated with implementing reliability measures (e.g., redundancy, testing) versus the economic impact of failures (e.g., loss of revenue, damage to reputation); provide examples of industries where this trade-off is critical, such as finance or healthcare.
+
+
+QUESTION 3
+----------------------------------------
+  (a) [5 marks] [Bloom: Understand] [Topic: Security dimensions]
+      1. Confidentiality: Prevent unauthorized disclosure of information; goal is to protect against information leakage. 2. Integrity: Ensure data and programs are changed only in authorized ways; goal is to protect against unauthorized tampering. 3. Availability: Ensure system services are accessible to authorized users when needed; goal is to protect against service denial.
+
+  (b) [8 marks] [Bloom: Analyze] [Topic: Safety software classes]
+      Primary safety-critical software: Directly causes injury, e.g., control software in medical devices. Implications of failure: Immediate risk to user safety. Secondary safety-critical software: Indirectly causes injury, e.g., medical database systems. Implications of failure: Potential for harm due to incorrect data or decision-making.
+
+  (c) [7 marks] [Bloom: Create] [Topic: Organizational resilience]
+      1. Defense in Depth: Utilizing multiple layers of security to prevent single points of failure. 2. Explicit Security Policy: Establishing clear security guidelines to guide organizational practices. 3. Redundancy & Diversity: Implementing diverse systems to mitigate risks associated with software failures. Importance: Each strategy helps ensure continuity, reduces risks, and enhances overall security posture.
+
+
+QUESTION 4
+----------------------------------------
+  (a) [6 marks] [Bloom: Apply] [Topic: Fault Tree Analysis]
+      1. Clearly outline the stages: Fault (human error), Error (system state), and Failure (visible issue). 2. Provide a relevant example, such as a coding mistake leading to a crash. 3. Explain the transition from Fault to Error to Failure.
+
+  (b) [8 marks] [Bloom: Analyze] [Topic: Availability and reliability]
+      1. Define availability (99.9%) and its impact on service delivery. 2. Analyze how this level of availability can affect reliability perceptions. 3. Discuss user trust in relation to service consistency and reliability. 4. Provide examples of potential downtime impacts on user experience.
+
+  (c) [6 marks] [Bloom: Evaluate] [Topic: Dependability levels]
+      1. Define high dependability levels and their significance in safety-critical contexts. 2. Evaluate potential consequences such as system failures, safety risks, and financial implications. 3. Discuss broader impacts on public trust and regulatory compliance.
+
+
+QUESTION 5
+----------------------------------------
+  (a) [5 marks] [Bloom: Understand] [Topic: Sociotechnical systems]
+      1. Definition of sociotechnical system. 2. Description of technical components (hardware, software). 3. Description of non-technical components (people, processes, regulations).
+
+  (b) [8 marks] [Bloom: Apply] [Topic: Improving dependability]
+      1. Identification of reliability issues (e.g., software failures, human errors). 2. Strategies for improving dependability (e.g., redundancy, training for users, regulatory compliance). 3. Explanation of how these strategies relate to both technical and non-technical components.
+
+  (c) [7 marks] [Bloom: Analyze] [Topic: Safety code modification]
+      1. Discussion of implications of modifying safety code (e.g., risk of introducing new faults). 2. Analysis of impacts on technical components (software/hardware) and non-technical components (people/processes). 3. Example of unintended consequences (e.g., user confusion, regulatory violations).
+

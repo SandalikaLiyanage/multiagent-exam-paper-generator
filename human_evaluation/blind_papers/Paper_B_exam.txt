@@ -1,0 +1,65 @@
+======================================================================
+University of Kelaniya
+Faculty of Science
+BSc (Honours) in Software Engineering
+
+Module: SENG 44212 — Software Safety and Reliability
+Duration: 2 hours
+Total Marks: 100
+
+Instructions: Answer ALL questions.
+
+                         *** PAPER B ***
+======================================================================
+
+QUESTION 1                                     [25 marks]
+----------------------------------------------------------------------
+  (a) Define the terms 'safety' and 'reliability' in the context of software systems. Highlight the key differences between these two concepts.
+      [5 marks]
+
+  (b) A software development team is tasked with creating a new online banking platform. Describe the steps they should take in conducting a risk assessment for this system. Include specific examples of assets that need protection, potential threats, and how these could affect safety and reliability.
+      [10 marks]
+
+  (c) Evaluate the importance of dependability properties in software systems. Discuss how safety and reliability contribute to the overall dependability of a system, and provide a scenario where a lack of these properties could lead to significant consequences.
+      [10 marks]
+
+
+QUESTION 2                                     [25 marks]
+----------------------------------------------------------------------
+  (a) Define the Fault-Error-Failure model and explain its significance in understanding system failures in software and hardware systems.
+      [5 marks]
+
+  (b) Analyze the roles of redundancy and diversity in enhancing software dependability. Discuss the potential risks associated with their implementation in safety-critical systems.
+      [8 marks]
+
+  (c) Design a safety-critical system for a hypothetical medical device. Outline the key safety requirements, redundancy strategies, and testing methodologies to ensure reliability and safety. Justify your design decisions.
+      [12 marks]
+
+
+QUESTION 3                                     [25 marks]
+----------------------------------------------------------------------
+  (a) Define the terms 'regulation' and 'compliance' in the context of software safety and reliability. Discuss the significance of these concepts in ensuring the safety of software systems.
+      [6 marks]
+
+  (b) Consider a software system in a healthcare environment that must meet specific functional reliability requirements. Identify and describe two types of functional reliability requirements applicable to this system, providing examples of how they can be implemented.
+      [8 marks]
+
+  (c) Analyze the relationship between availability and reliability in a software system designed for air traffic control. Discuss how failures in this context can affect operational effectiveness and the strategies that can be employed to enhance both availability and reliability.
+      [11 marks]
+
+
+QUESTION 4                                     [25 marks]
+----------------------------------------------------------------------
+  (a) Define a sociotechnical system and explain its key components, highlighting the importance of considering both technical and non-technical elements.
+      [5 marks]
+
+  (b) Critically evaluate the four stages of resilience (Recognition, Resistance, Recovery, and Reinstatement) in the context of a software system experiencing a cyber-attack. Discuss how effective implementation of each stage contributes to overall system dependability.
+      [10 marks]
+
+  (c) Design a resilience strategy for a cloud-based application that ensures service availability and data integrity. Your strategy should incorporate elements from the resilience engineering framework and address potential security threats. Provide details on how you would implement and assess this strategy.
+      [10 marks]
+
+
+======================================================================
+END OF PAPER
+======================================================================

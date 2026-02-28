@@ -1,0 +1,14 @@
+{
+  "Paper A": {
+    "approach": "multi-agent",
+    "provider": "openai",
+    "timestamp": "20260218_051313",
+    "original_file": "data\\outputs\\exam_paper_openai_20260218_051313.txt"
+  },
+  "Paper B": {
+    "approach": "multi-agent",
+    "provider": "openai",
+    "timestamp": "20260216_175943",
+    "original_file": "data\\outputs\\exam_paper_openai_20260216_175943.txt"
+  }
+}

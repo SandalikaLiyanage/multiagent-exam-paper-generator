@@ -1,0 +1,77 @@
+======================================================================
+University of Kelaniya
+Faculty of Science
+BSc (Honours) in Software Engineering
+
+Module: SENG 44212 — Software Safety and Reliability
+Duration: 2 hours
+Total Marks: 100
+
+Instructions: Answer ALL questions.
+
+                         *** PAPER A ***
+======================================================================
+
+QUESTION 1                                     [20 marks]
+----------------------------------------------------------------------
+  (a) Define dependability in the context of software systems. Discuss the factors that influence the required dependability properties based on a system’s purpose and risk level.
+      [5 marks]
+
+  (b) Consider a scenario where a medical device, such as an insulin pump, experiences a software failure. Identify and explain the safety-critical aspects of this system and how they relate to dependability properties.
+      [8 marks]
+
+  (c) Analyze the potential risks associated with a failure in a safety-critical system. Discuss how these risks can be assessed and mitigated through safety cases and other safety engineering practices.
+      [7 marks]
+
+
+QUESTION 2                                     [20 marks]
+----------------------------------------------------------------------
+  (a) Define the Fault-Error-Failure model and describe its significance in the context of software reliability. Include the main components involved in this model.
+      [5 marks]
+
+  (b) Consider a software system that requires high availability. Describe how you would implement redundancy and diversity in the system to enhance its dependability. Provide specific examples of techniques or strategies you would employ.
+      [8 marks]
+
+  (c) Analyze the economic implications of investing in software dependability. Discuss the trade-offs between the cost of implementing dependability measures and the potential costs incurred from system failures. Use examples to illustrate your points.
+      [7 marks]
+
+
+QUESTION 3                                     [20 marks]
+----------------------------------------------------------------------
+  (a) Define the three dimensions of security known as the CIA Triad. Provide a brief description of each dimension and its primary goal in the context of software systems.
+      [5 marks]
+
+  (b) Analyze the differences between primary and secondary safety-critical software. Provide examples of each and discuss the implications of failures in these classes of software on users and organizations.
+      [8 marks]
+
+  (c) Create a conceptual framework for enhancing organizational resilience in the face of software failures. Discuss at least three key strategies that organizations could implement to improve their resilience and justify their importance.
+      [7 marks]
+
+
+QUESTION 4                                     [20 marks]
+----------------------------------------------------------------------
+  (a) Using the Fault-Error-Failure model, illustrate how a human error can lead to a system failure in a software application. Provide a concise example and explain each stage of the model in your illustration.
+      [6 marks]
+
+  (b) Consider a cloud-based service that promises 99.9% availability. Analyze the implications of this promise on its reliability and user trust. Discuss the relationship between availability and reliability, and how they impact end-user experience.
+      [8 marks]
+
+  (c) Evaluate the importance of achieving high dependability levels in safety-critical systems, such as medical devices or aviation software. Discuss the potential consequences of failing to meet these dependability levels.
+      [6 marks]
+
+
+QUESTION 5                                     [20 marks]
+----------------------------------------------------------------------
+  (a) Define a sociotechnical system and describe its main components, differentiating between technical and non-technical elements.
+      [5 marks]
+
+  (b) Consider a software application used in a healthcare setting that has recently experienced reliability issues. Discuss at least three strategies that could be employed to improve its dependability, referring to the roles of both technical and non-technical components within the sociotechnical system.
+      [8 marks]
+
+  (c) Analyze the implications of modifying safety code in a sociotechnical system. Discuss potential impacts on both the technical and non-technical components, and provide an example of a situation where such modifications could lead to unintended consequences.
+      [7 marks]
+
+
+======================================================================
+END OF PAPER
+======================================================================
